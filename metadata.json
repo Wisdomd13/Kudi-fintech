@@ -1,0 +1,6 @@
+{
+  "name": "Kudi - Digital Wallet & Payments",
+  "description": "Mobile-first digital wallet and payments app for instant money transfer, bill payments, airtime, savings, virtual cards, and double-entry ledger analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
